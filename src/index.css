@@ -1,3 +1,23 @@
 @tailwind base;
 @tailwind components;
 @tailwind utilities;
+
+:root{
+  --primary:#dc2626;
+  --primary-soft:#7f1d1d;
+
+  --bg-color:#09090b;
+  --card-color:#18181b;
+  --border-color:#27272a;
+
+  --text-color:#ffffff;
+  --subtext-color:#71717a;
+
+  --input-bg:#09090b;
+  --button-text:#ffffff;
+}
+
+body{
+  background:var(--bg-color);
+  color:var(--text-color);
+}
